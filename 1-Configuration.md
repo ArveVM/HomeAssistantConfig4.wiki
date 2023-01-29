@@ -173,10 +173,11 @@ YAML-tutorials:
 ### How:
 
 ####   Required Functionality:
-     - my basics: Packages
+
+  - my basics: Packages
 
 ####   My implementation:
-     - node_anchor to re-use code
+  - node_anchor to re-use code
 --- 
 <br />
 <br />
@@ -200,16 +201,16 @@ What is templating:
   
 ### Why
   
-  - to combine expressions and logic in YAML. Used in Automations and Template-sensors everywhere in my config
+- to combine expressions and logic in YAML. Used in Automations and Template-sensors everywhere in my config
 
 ### How:
-   Required Functionality:
+Required Functionality:
 
-     - my basics: Packages
+- my basics: Packages
 
-   My implementation:
+My implementation:
 
-     - all over
+- all over
 
    --- 
   <br />
