@@ -8,7 +8,7 @@
 ## Table of contents:
 |Chapters   |Description/purpose |
 | ----------| ----------------------------- |
-|[1. Config-"backend"](#1-configuration)| About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
+|[[1 Configuration]]| About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
 |[2. Presentation](#2-presentation)     | YAML-dashboard, Mushroom and Popup's |
 |[3. Solutions](#3-solutions)   |About my method(s) for grouping "everything HA" in Solutions|
 |[4. Functionality](#4-functionality)|About added functionality required to produce Solutions|
