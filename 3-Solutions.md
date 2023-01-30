@@ -1,4 +1,4 @@
-About solution [[#solutions-main]]
+About solution [[#solutions-main]]   [[1-Configuration#solutions-main]]
 
 
 
