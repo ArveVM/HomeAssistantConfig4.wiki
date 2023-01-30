@@ -1,6 +1,6 @@
 # Structured quick links:
 
-  [[Home]]  
+[[Home]]  
 
 [[0-Mentors-&-Inspirators]]  
 [[1-Configuration]]  
@@ -9,4 +9,4 @@
 [[4-Functionality]]  
 [[5-General-info]]
 
-[[7-Disclaimer]]
+[[9-Disclaimer]]
