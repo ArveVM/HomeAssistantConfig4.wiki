@@ -1,3 +1,7 @@
+About solution [[#solutions-main]]
+
+
+
 # 3.1. Area-specific solutions:
 
 - [Kid S - linen](https://github.com/ArveVM/HomeAssistantConfig4/tree/master/avm_yaml/packages/solutions/kids_linen.md): Settings of last changed linen, length until next, length until warning, create and complete todo 
