@@ -8,7 +8,8 @@
 ## Table of contents:
 |Chapters   |Description/purpose |
 | ----------| ----------------------------- |
-|[[0. Mentors & Inspirators]] |Well earned tribute to a bunch of people!!|
+|[[Mentors-and-Inspirators]] |Well earned tribute to a bunch of people!!|
+| ----------| ----------------------------- |
 |[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
 |[[2-presentation]] | YAML-dashboard, Mushroom and Popup's |
 |[[3-solutions]] |About my method(s) for grouping "everything HA" in Solutions|
