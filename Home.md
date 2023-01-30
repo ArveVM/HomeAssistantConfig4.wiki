@@ -8,12 +8,13 @@
 ## Table of contents:
 |Chapters   |Description/purpose |
 | ----------| ----------------------------- |
-|[[1 Configuration]]| About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
-|[2. Presentation](#2-presentation)     | YAML-dashboard, Mushroom and Popup's |
-|[3. Solutions](#3-solutions)   |About my method(s) for grouping "everything HA" in Solutions|
-|[4. Functionality](#4-functionality)|About added functionality required to produce Solutions|
-|[5. General info](#5-general-info)|Yeah, some blabla|
-|[6. Mentors & Inspirators](#6-mentors--inspirators)|Well earned tribute to a bunch of people!!|
-|[7. Disclaimer](#7-disclaimer)|Because everyone has one ;)|
+|[[0. Mentors & Inspirators]] |Well earned tribute to a bunch of people!!|
+|[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
+|[[2-presentation]] | YAML-dashboard, Mushroom and Popup's |
+|[[3-solutions]] |About my method(s) for grouping "everything HA" in Solutions|
+|[[4-functionality]] |About added functionality required to produce Solutions|
+|[[5-general-info]] |Yeah, some blabla|
+| ----------| ----------------------------- |
+|[[9-disclaimer]] |Because everyone has one ;)|
 <br />
 <br />
