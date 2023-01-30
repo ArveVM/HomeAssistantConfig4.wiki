@@ -1,6 +1,6 @@
 # Structured quick links:
 
-    [[Home]]  
+  [[Home]]  
 [[0-Mentors-&-Inspirators]]  
 [[1-Configuration]]  
 [[2-Presentation]]  
