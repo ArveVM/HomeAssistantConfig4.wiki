@@ -50,7 +50,7 @@ Sensors:
 - Eva meeter-reader (https://www.zigbee2mqtt.io/devices/HSE2905E.html#datek-hse2905e)
 
 Integrations:
-- Browser Mod
+
 - BTHome
 - ESPHome
 - Glances
