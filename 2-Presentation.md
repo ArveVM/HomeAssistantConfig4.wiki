@@ -15,6 +15,7 @@ This file is about my precentation, the principles I have selected to use.
 - [Mushroom/popup's;Card-in-card, templating](#mushroompopups-card-in-card-templating-colours-popups-tabbed-card)
 - [Themes](#themes)
 
+---
 <br />
 <br />
 
@@ -124,7 +125,7 @@ By using YAML-dashboard it opens up a few more tools one can use:
   - templating, change colours by entity state (see chips in area-cards)
   - Popup, on most chips in room-cards,, 
   - (this requires BrowserMod2,, #thanksThomasLoven)
-  
+---
 <br />
 <br />
 
