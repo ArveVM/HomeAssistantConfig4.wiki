@@ -6,7 +6,7 @@ Only those with some level of config or interest for myself/others are documente
 **Quick overview:**
 
 - [General](#general)
-- [Integrations (HA-official)](#functionality-integrationsadd-ons-etc)
+- [Integrations (HA-official)](#integrations-ha-official)
 - [Solutions; Main](#solutions-main)
 ---
 <br />
@@ -56,7 +56,11 @@ Only those with some level of config or interest for myself/others are documente
 <br />
 <br />
 
-# HACS-integrations: 
+# Integrations (HACS):
+HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
+[What can HACS do?](https://hacs.xyz/docs/basic/getting_started#what-can-hacs-do)
+
+**PS; there are also repositories added manually and installed/maintained through HACS, but I still list them as HACS-integrations (since they are maintanied within that scope for me) - see readme for each HACS-integration for specifications on how to install etc etc**
 
 - [PriceAnalyzer](https://github.com/erlendsellie/priceanalyzer) - Nordpool-spot prices with a bunch of analytical input - including blueprints etc for easy adoptation - [MyDocumentation](4.2-Func.HACS-PriceAnalyzer)
 - [EnergyScore](https://github.com/knudsvik/EnergyScore) - Some wodo-calculation of how well we manage to utilize cheapest hours - [PwrCtrl_EnergyScore.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/pwrctrl/pwrctrl_energyscore.yaml)
