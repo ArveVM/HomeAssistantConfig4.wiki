@@ -94,7 +94,7 @@ Doc-requ:
 ### Those with YAML-config and/or documentation:
 |Name/link   |My Implementation | Why  |
 |------------|---------------|------|
-|[PriceAnalyzer](https://github.com/erlendsellie/priceanalyzer)|[[Func.HACS-PriceAnalyzer]]|Nordpool-spot prices with a bunch of analytical input - including blueprints etc for easy adoptation|
+|[PriceAnalyzer](https://github.com/erlendsellie/priceanalyzer)|[[IntHACS-PriceAnalyzer]]|Nordpool-spot prices with a bunch of analytical input - including blueprints etc for easy adoptation|
 |[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/powercalc.yaml)|Add power-sensors and power-aggregation|
 |||
 
