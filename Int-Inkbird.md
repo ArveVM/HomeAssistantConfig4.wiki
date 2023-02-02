@@ -8,7 +8,7 @@
 - Prereqs:
   - Bluetooth-integration
   - Bluetooth-radio:
-    - Use ESPHome with ESP32's as Bluetooth-proxies to get Bluetooth range of (soon) the entire house
+    - I use ESPHome with ESP32's as Bluetooth-proxies to get Bluetooth range of (soon) the entire house
   - Add devices with discovery/add 
 
 
