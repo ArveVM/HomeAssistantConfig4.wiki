@@ -27,19 +27,15 @@ Only those with some level of config or interest for myself/others are documente
 |------------|---------------|------|
 |[Deafult Config](https://www.home-assistant.io/integrations/default_config/) | [default_config.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/default_config.yaml)| Adding/tweeeking default HA-functionality,, ,se yaml-file for config/comments |
 |[Template](https://www.home-assistant.io/integrations/template/)|All over| Create sensors based upon all sorts of other sensor-data/entities <br /> [Advanced Templating](https://www.home-assistant.io/integrations/template/) - is also used directly in triggers/states in automations/script/dashboards etc |
-|[Dashboard/Lovelace]((https://www.home-assistant.io/dashboards) <br /> [Combine GUI and YAML-dashboards](https://www.home-assistant.io/dashboards/dashboards)|[lovelace.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/lovelace.yaml)| Enable both GUI and YAML-dashboard |
+|[Dashboard/Lovelace](https://www.home-assistant.io/dashboards) <br /> [Combine GUI and YAML-dashboards](https://www.home-assistant.io/dashboards/dashboards)|[lovelace.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/lovelace.yaml)| Enable both GUI and YAML-dashboard |
 |||
 |[Bluetooth](https://www.home-assistant.io/integrations/bluetooth) |[[Int-Bluetooth]]|Enable Bluetoot-functionality for other integrations|
 |[Inkbird](https://www.home-assistant.io/integrations/inkbird) |[[Int-Inkbird]]|Temp sensors for fridge/freezers and bbq|
 |[BTHome](https://www.home-assistant.io/integrations/bthome) |[[Int-BTHome]]|Temp sensors with display|
 |||
-
-|Integration| [Logitech Harmony Hub](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/logitech_harmony_hub.md) | Hub for remote-control |
-
+|[Logitech Harmony Hub](https://www.home-assistant.io/integrations/harmony)|[[Int-Logitech-Harmony-Hub]] | Hub for remote-control |
 
 
-- [lovelace.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/lovelace.yaml) - enable both GUI and YAML-dashboard [HA-documentation]
-  - Documentation on how to combine GUI and YAML-dashboards: https://www.home-assistant.io/dashboards/dashboards/
 - [AdGuard](https://www.home-assistant.io/integrations/adguard/) Integration to AdGuard docker in unRaid - see Adguard-solution for my usage
 
 - BTHome - get sensor-data from BThome s
