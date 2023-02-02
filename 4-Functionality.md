@@ -25,7 +25,7 @@ Only those with some level of config or interest for myself/others are documente
 # Integrations - HA-official: 
 
 ### Those with YAML-config and/or documentation:
-|Name/link   |Implementation | Why  |
+|Name/link   |My Implementation | Why  |
 |------------|---------------|------|
 |[Deafult Config](https://www.home-assistant.io/integrations/default_config/) | [default_config.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/default_config.yaml)| Adding/tweeeking default HA-functionality,, ,se yaml-file for config/comments |
 |[Template](https://www.home-assistant.io/integrations/template/)|All over| Create sensors based upon all sorts of other sensor-data/entities <br /> [Advanced Templating](https://www.home-assistant.io/integrations/template/) - is also used directly in triggers/states in automations/script/dashboards etc |
