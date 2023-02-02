@@ -83,9 +83,9 @@ HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
 - [Home Assistant Plant](https://github.com/Olen/homeassistant-plant)
 - [Team Tracker](https://github.com/vasqued2/ha-teamtracker)
 - [Norwegian Tide](https://github.com/tmjo/ha-norwegiantide)
-<br />
 
-**Huge thanks to the creators of those integrations!! **
+**Huge thanks to the creators of those integrations!!**
+
 ---
 
 <br />
