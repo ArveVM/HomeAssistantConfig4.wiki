@@ -1,8 +1,17 @@
 As from my config-principles; addons and integrations are the enablers of functionality.
 Only those with some level of config or interest for myself/others are documented.
 <br />
-
 <br />
+
+**Quick overview:**
+
+- [General](#general)
+- [Integrations (HA-official)](#functionality-integrationsadd-ons-etc)
+- [Solutions; Main](#solutions-main)
+---
+<br />
+<br />
+
 
 # General: 
 - HA setup with home-zone etc registered in GUI
@@ -11,7 +20,7 @@ Only those with some level of config or interest for myself/others are documente
 <br />
 <br />
 
-# Integrations: 
+# Integrations (HA-official): 
 
 |Name/link   |Implementation | Why  |
 |------------|---------------|------|
