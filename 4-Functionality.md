@@ -6,8 +6,9 @@ Only those with some level of config or interest for myself/others are documente
 **Quick overview:**
 
 - [General](#general)
-- [Integrations - HA-official](#integrations-ha-official)
-- [integrations - HACS](#integrations-hacs)
+- [Integrations - HA-official](#integrations---ha-official)
+- [Integrations - HACS](#integrations---hacs)
+- [Frontend - HACS](#frontend---hacs)
 ---
 <br />
 <br />
@@ -81,7 +82,7 @@ Huge thanks to the creators of those integrations!!
 <br />
 <br />
  
-# HACS-frontend: 
+# Frontend - HACS: 
 - [ApexCharts-card](https://github.com/RomRider/apexcharts-card)
 - [Auto-entities](https://github.com/thomasloven/lovelace-auto-entities)
 - [stack-in-card](https://github.com/custom-cards/stack-in-card) - add multiple card into one card (see exampes on room/area-cards)
@@ -92,14 +93,29 @@ Huge thanks to the creators of those integrations!!
 <br />
 <br />
 
-# HA-Add-ons:
+# Add-ons:
+
+## Add-ons - HA official
 
 - GoogleDrive backup
+- Samba share
+- Terminal & SSH
+- File Editor - edit yaml-files
+- ESPHome (depricated, replaced by ESPHome docker in unRaid
+- Mosquitto broker (depricated, replaced by Mosquito docker in unRaid)
+- DNSmasq (depricated, replaced by Adguard)
+- Duckdns (depricated, replaced by ngnix)
+- Let's encrypt (depricated, replaced by ngnix)
+
+## Add-ons - HACS
+- Studio Code Server - edit yaml-files, sync config to GitHub
+- Chrony (depricated, replaced by ntp on unRaid
+
 ---
 <br />
 <br />
 
-# unRaid Docker "Add-ons":
+## Add-ons - unRaid Dockers:
 
 - AdGuard
 - Zigbee2mqtt
