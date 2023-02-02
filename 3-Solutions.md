@@ -1,27 +1,25 @@
-Read more about solution in
-- 1. Configuration: [[#solutions-main]]   [[1-Configuration#solutions-main]]
-https://github.com/ArveVM/HomeAssistantConfig4/wiki/1-Configuration#solutions-main
+Read more about solution in:
+- Configuration: [[1-Configuration#solutions-main]]
+- My config principles: [[My-Config-principles]]
 
 **Quick overview:**
 
-- [Packages; Core structure](#packages-core-structure)
-- [Functionality; Integrations/Add-ons etc.](#functionality-integrationsadd-ons-etc)
-- [Solutions; Main](#solutions-main)
-- [Solutions; Compartmentalized Solutions](#solutions-compartmentalized-solutions)
-- [Configureation; Share](#configuration-share)
-- ["Advanced YAML-guide"](#advanced-yaml-guide)
+- [Area-specifig solutions](#Area-specific-solutions)
+- [General solutions](#General-solutions)
 
+- [Backend Solutions](#Backend-solutions)
+---
 <br />
 <br />
 
-# 3.1. Area-specific solutions:
+# Area-specific solutions:
 
 - [Kid S - linen](https://github.com/ArveVM/HomeAssistantConfig4/tree/master/avm_yaml/packages/solutions/kids_linen.md): Settings of last changed linen, length until next, length until warning, create and complete todo 
 ---
 <br />
 <br />
 
-# 3.2. General solutions:
+# General solutions:
 - [Cameras](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/cameras.md) - Frigate, connection to cameras and card-setup
 
 - Whole house:
@@ -96,7 +94,7 @@ https://github.com/ArveVM/HomeAssistantConfig4/wiki/1-Configuration#solutions-ma
 <br />
 <br />
 
-# 3.9. Backend:
+# Backend Solutions:
 - [HA-stats](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/hastats.md) my HA-instance's stats of sensor-count and yaml-line-count development  
 - [AdGuard](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/adguard.md) | Enable HA-control of AdGuard |
 - Network - capacity
