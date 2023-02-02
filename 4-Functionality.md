@@ -33,8 +33,11 @@ Only those with some level of config or interest for myself/others are documente
 |[Inkbird](https://www.home-assistant.io/integrations/inkbird) |[[Int-Inkbird]]|Temp sensors for fridge/freezers and bbq|
 |[BTHome](https://www.home-assistant.io/integrations/bthome) |[[Int-BTHome]]|Temp sensors with display|
 |||
+|[Shelly](https://www.home-assistant.io/integrations/shelly/)|[[Int-Shelly]]| Integrate Shelly-pucks, bulbs and power-sockets
 |[Logitech Harmony Hub](https://www.home-assistant.io/integrations/harmony)|[[Int-Logitech-Harmony-Hub]] | Hub for remote-control |
-
+|||
+|||
+|[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
 
 - [AdGuard](https://www.home-assistant.io/integrations/adguard/) Integration to AdGuard docker in unRaid - see Adguard-solution for my usage
 
