@@ -6,8 +6,8 @@ Only those with some level of config or interest for myself/others are documente
 **Quick overview:**
 
 - [General](#general)
-- [Integrations (HA-official)](#integrations-ha-official)
-- [Solutions; Main](#solutions-main)
+- [Integrations - HA-official](#integrations-ha-official)
+- [integrations - HACS](#integrations-hacs)
 ---
 <br />
 <br />
@@ -20,7 +20,7 @@ Only those with some level of config or interest for myself/others are documente
 <br />
 <br />
 
-# Integrations (HA-official): 
+# Integrations - HA-official: 
 
 |Name/link   |Implementation | Why  |
 |------------|---------------|------|
@@ -56,7 +56,7 @@ Only those with some level of config or interest for myself/others are documente
 <br />
 <br />
 
-# Integrations (HACS):
+# Integrations - HACS:
 HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
 [What can HACS do?](https://hacs.xyz/docs/basic/getting_started#what-can-hacs-do)
 
