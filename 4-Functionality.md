@@ -91,9 +91,17 @@ HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
 **PS; there are also repositories added manually and installed/maintained through HACS, but I still list them as HACS-integrations (since they are maintanied within that scope for me) - see readme for each HACS-integration for specifications on how to install etc etc**
 
 Doc-requ:
+### Those with YAML-config and/or documentation:
+|Name/link   |My Implementation | Why  |
+|------------|---------------|------|
+|[Bluetooth](https://www.home-assistant.io/integrations/bluetooth) |[[Int-Bluetooth]]|Enable Bluetoot-functionality for other integrations|
+|[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml]|Add power-sensors and power-aggregation|
+|||
+
+
 - [Browser_mod2](https://github.com/thomasloven/hass-browser_mod) used "everywhere" for pop-up functionality 
 - [Lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) - enable passing of variables to cards (among othther brilliant functionality)
-- [PowerCalc](https://github.com/bramstroker/homeassistant-powercalc) - Add power-sensors and power-aggregation - my implementation; [powercalc.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/powercalc.yaml) 
+-  - (https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/powercalc.yaml) 
 - [Frigate](https://github.com/blakeblackshear/frigate-hass-integration)
 
 
