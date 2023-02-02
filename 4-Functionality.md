@@ -8,7 +8,8 @@ Only those with some level of config or interest for myself/others are documente
 - [General](#general)
 - [Integrations - HA-official](#integrations---ha-official)
 - [Integrations - HACS](#integrations---hacs)
-- [Frontend - HACS](#frontend---hacs)
+- [Frontend - HACS](#frontend---hacs) - HA/HACS/unRaid
+- [Add-ons](#add-ons)
 ---
 <br />
 <br />
