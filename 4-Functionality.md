@@ -94,18 +94,17 @@ Doc-requ:
 ### Those with YAML-config and/or documentation:
 |Name/link   |My Implementation | Why  |
 |------------|---------------|------|
-|[Bluetooth](https://www.home-assistant.io/integrations/bluetooth) |[[Int-Bluetooth]]|Enable Bluetoot-functionality for other integrations|
-|[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml]|Add power-sensors and power-aggregation|
+|[PriceAnalyzer](https://github.com/erlendsellie/priceanalyzer)|[[Func.HACS-PriceAnalyzer]]|Nordpool-spot prices with a bunch of analytical input - including blueprints etc for easy adoptation|
+|[PowerCalc](https://github.com/bramstroker/homeassistant-powercalc)|[powercalc.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/powercalc.yaml)|Add power-sensors and power-aggregation|
 |||
 
 
 - [Browser_mod2](https://github.com/thomasloven/hass-browser_mod) used "everywhere" for pop-up functionality 
 - [Lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) - enable passing of variables to cards (among othther brilliant functionality)
--  - (https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/powercalc.yaml) 
 - [Frigate](https://github.com/blakeblackshear/frigate-hass-integration)
 
 
-- [PriceAnalyzer](https://github.com/erlendsellie/priceanalyzer) - Nordpool-spot prices with a bunch of analytical input - including blueprints etc for easy adoptation - [MyDocumentation](4.2-Func.HACS-PriceAnalyzer)
+
 - [EnergyScore](https://github.com/knudsvik/EnergyScore) - Some wodo-calculation of how well we manage to utilize cheapest hours - [PwrCtrl_EnergyScore.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/pwrctrl/pwrctrl_energyscore.yaml)
 - [Easee EV Charger](https://github.com/fondberg/easee_hass)
 - [Volkswagenn We Connect ID](https://github.com/mitch-dc/volkswagen_we_connect_id)
