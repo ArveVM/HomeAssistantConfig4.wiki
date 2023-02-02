@@ -1,6 +1,18 @@
 This file is about my configuration, the principles I have selected to use.
 <br />
+<br />
 
+**Quick overview:**
+
+- [Packages; Core structure](#packages-core-structure)
+- [Functionality; Integrations/Add-ons etc.](#functionality-integrationsadd-ons-etc)
+- [Solutions; Main](#solutions-main)
+- [Solutions; Compartmentalized Solutions](#solutions-compartmentalized-solutions)
+- [Configureation; Share](#configuration-share)
+- ["Advanced YAML-guide"](#advanced-yaml-guide)
+
+<br />
+<br />
 
 
 # Packages; Core structure
