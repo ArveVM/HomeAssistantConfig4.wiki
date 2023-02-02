@@ -1,12 +1,13 @@
 Read more about solution in:
 - Configuration: [[1-Configuration#solutions-main]]
 - My config principles: [[My-Config-principles]]
+<br />
+<br />
 
 **Quick overview:**
 
 - [Area-specifig solutions](#Area-specific-solutions)
 - [General solutions](#General-solutions)
-
 - [Backend Solutions](#Backend-solutions)
 ---
 <br />
