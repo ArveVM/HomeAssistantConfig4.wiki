@@ -24,6 +24,7 @@ Only those with some level of config or interest for myself/others are documente
 
 # Integrations - HA-official: 
 
+### Those with YAML-config and/or documentation:
 |Name/link   |Implementation | Why  |
 |------------|---------------|------|
 |[Deafult Config](https://www.home-assistant.io/integrations/default_config/) | [default_config.yaml](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/default_config.yaml)| Adding/tweeeking default HA-functionality,, ,se yaml-file for config/comments |
@@ -39,6 +40,10 @@ Only those with some level of config or interest for myself/others are documente
 |||
 |||
 |[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
+<br />
+<br />
+
+### Pending cleanup:
 
 - [AdGuard](https://www.home-assistant.io/integrations/adguard/) Integration to AdGuard docker in unRaid - see Adguard-solution for my usage
 
@@ -57,7 +62,11 @@ Only those with some level of config or interest for myself/others are documente
 - [Shelly](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/shelly.md) - Sun
 - Uptime
 - WLED
+<br />
+<br />
 
+### All with GUI-config:
+(most which is self-explaintory thorugh official doc. For documentation- see above)
 
 
 ---
