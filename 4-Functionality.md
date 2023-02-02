@@ -29,11 +29,10 @@ Only those with some level of config or interest for myself/others are documente
 |[Template](https://www.home-assistant.io/integrations/template/)|All over| Create sensors based upon all sorts of other sensor-data/entities <br /> [Advanced Templating](https://www.home-assistant.io/integrations/template/) - is also used directly in triggers/states in automations/script/dashboards etc |
 |||
 |[Bluetooth](https://www.home-assistant.io/integrations/bluetooth) |[[Int-Bluetooth]]|Enable Bluetoot-functionality for other integrations|
-|[Inkbird](https://www.home-assistant.io/integrations/inkbird) |[[Int-Inkbird]]|Temp sensors for fridge/freezers|
+|[Inkbird](https://www.home-assistant.io/integrations/inkbird) |[[Int-Inkbird]]|Temp sensors for fridge/freezers and bbq|
+|[BTHome](https://www.home-assistant.io/integrations/bthome) |[[Int-BTHome]]|Temp sensors with display|
 |||
-|[Bluetooth](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/bluetooth.md)| Enabler for BT-functionality |
-|Integration| [BTHome](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/bt_home.md) | BTHome-firmware flashed sensors |
-|Integration| [Inkbird](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/inkbird.md) | BT-sensors from Inkbird |
+
 |Integration| [Logitech Harmony Hub](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/logitech_harmony_hub.md) | Hub for remote-control |
 
 
