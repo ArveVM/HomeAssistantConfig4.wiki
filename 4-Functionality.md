@@ -79,8 +79,8 @@ HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
 - [Volkswagenn We Connect ID](https://github.com/mitch-dc/volkswagen_we_connect_id)
 - [Monitor Docker](https://github.com/ualex73/monitor_docker)
 - [start_time](https://github.com/AlexxIT/StartTime) - used in HAstats-integrations (to count number of integrations loaded, and present their startup-times
-- [OpenPlantbook](https://github.com/Olen/home-assistant-openplantbook)
-- [Home Assistant Plant](https://github.com/Olen/homeassistant-plant)
+- [OpenPlantbook](https://github.com/Olen/home-assistant-openplantbook) - Let Plant get data from openplantbook, input to thresholds
+- [Home Assistant Plant](https://github.com/Olen/homeassistant-plant) -  Create devices of plants, get data from openplantbook, create thresholds, present in card
 - [Team Tracker](https://github.com/vasqued2/ha-teamtracker)
 - [Norwegian Tide](https://github.com/tmjo/ha-norwegiantide)
 
@@ -96,7 +96,7 @@ HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
 - [Auto-entities](https://github.com/thomasloven/lovelace-auto-entities)
 - [stack-in-card](https://github.com/custom-cards/stack-in-card) - add multiple card into one card (see exampes on room/area-cards)
 - [tabbed card](https://github.com/kinghat/tabbed-card) - see example on any area heating card)
-- 
+- [Flower Card](https://github.com/Olen/lovelace-flower-card/) - Present plant in card, showing name, picture, thresholds
 - mini-graph-card
 ---
 <br />
@@ -119,8 +119,6 @@ HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
 ## Add-ons - HACS
 - Studio Code Server - edit yaml-files, sync config to GitHub
 - Chrony (depricated, replaced by ntp on unRaid
-
----
 <br />
 <br />
 
@@ -135,14 +133,3 @@ HACS is acronym for Home Assistant Community Store - https://hacs.xyz/
   - with the [Home Assistant Configuration Helper extension](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant)
   - and "sync/sharing" to my public GitHub-repo enabled  (this actal repo) :) 
 <br />
-
-OLD LISTING OF INTEGRATIONS/ADDONS (need a bit of a cleanup):
-
-| Type      | Name                                       | Description/purpose |
-| ----------| ------------------------------------------ | ------------------- |
-| Integration | [NUT](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/nut.md)  | UPS-integration
-|Integration| [Shelly](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/integrations/shelly.md) | Direct integration to puck's and plugs. Power monitoring, garage-doors etc |
-|Integration| [Uptime](https://www.home-assistant.io/integrations/uptime/) | Show when Home Assistant was last started
-|HACS-int   | [Plant](https://github.com/Olen/homeassistant-plant/) | Create devices of plants, get data from openplantbook, create thresholds, present in card
-|HACS-int   | [ OpenPlantbook](https://github.com/Olen/home-assistant-openplantbook) | Let Plant get data from openplantbook, input to thresholds
-|HACS-card  | [ Flower Card](https://github.com/Olen/lovelace-flower-card/) | Present plant in card, showing name, picture, thresholds
