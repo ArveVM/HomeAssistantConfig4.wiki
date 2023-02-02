@@ -7,7 +7,18 @@ This file is about my precentation, the principles I have selected to use.
 <br />
 <br />
 
-# Both GUI and YAML-dashboard; Easy sharing, include one card several places, entity-inject in cards
+**Quick overview:**
+
+- [Both GUI and YAML-dashboard](#both-gui-and-yaml-dashboard)
+- [Advanced YAML-dashboard-guide: Card include](#advanced-yaml-dashboard-guide-card-include)
+- [Advanced YAML-dashboard-guide: "entity inject"](#advanced-yaml-dashboard-guide-entity-inject)
+- [Mushroom/popup's;Card-in-card, templating](#mushroompopups-card-in-card-templating-colours-popups-tabbed-card)
+- [Themes](#themes)
+
+<br />
+<br />
+
+# Both GUI and YAML-dashboard
 <br />
  
 By using YAML-dashboard it opens up a few more tools one can use:
@@ -114,3 +125,12 @@ By using YAML-dashboard it opens up a few more tools one can use:
   - Popup, on most chips in room-cards,, 
   - (this requires BrowserMod2,, #thanksThomasLoven)
   
+<br />
+<br />
+
+# Themes
+<br />
+
+Currently still stuck on the UI-minimalist dark theme,, I've shared it so you can pick elements neeeded to get same view as my dashboard/card
+I believe it is only line-depth on ha-card that is actually required, but there are also color-definitions that are in use 
+,,, will need to dig deeper into themes/coulors when finished with actual dashboards ;)
