@@ -17,3 +17,5 @@
 |[[9-disclaimer]] |Because everyone has one ;)|
 <br />
 <br />
+
+I will also gather documentation of dockers and other supporting functionality under 4-Functionality, so it is possible to re-do my steps to my actual config.
