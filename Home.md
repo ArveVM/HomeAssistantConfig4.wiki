@@ -11,12 +11,12 @@
 |[[Mentors-and-Inspirators]] |Well earned tribute to a bunch of people!!|
 |||
 |[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
-|[[2-presentation]] | YAML-dashboard, Mushroom and Popup's |
-|[[3-solutions]] |About my method(s) for grouping "everything HA" in Solutions|
-|[[4-functionality]] |About added functionality required to produce Solutions|
-|[[5-general-info]] |Yeah, some blabla|
+|[[2-Presentation]] | YAML-dashboard, Mushroom and Popup's |
+|[[3-Solutions]] |About my method(s) for grouping "everything HA" in Solutions|
+|[[4-Functionality]] |About added functionality required to produce Solutions|
+|[[5-General-info]] |Yeah, some blabla|
 |||
-|[[9-disclaimer]] |Because everyone has one ;)|
+|[[9-Disclaimer]] |Because everyone has one ;)|
 <br />
 <br />
 
