@@ -1,6 +1,18 @@
-About solution [[#solutions-main]]   [[1-Configuration#solutions-main]]
+Read more about solution in
+- 1. Configuration: [[#solutions-main]]   [[1-Configuration#solutions-main]]
+https://github.com/ArveVM/HomeAssistantConfig4/wiki/1-Configuration#solutions-main
 
+**Quick overview:**
 
+- [Packages; Core structure](#packages-core-structure)
+- [Functionality; Integrations/Add-ons etc.](#functionality-integrationsadd-ons-etc)
+- [Solutions; Main](#solutions-main)
+- [Solutions; Compartmentalized Solutions](#solutions-compartmentalized-solutions)
+- [Configureation; Share](#configuration-share)
+- ["Advanced YAML-guide"](#advanced-yaml-guide)
+
+<br />
+<br />
 
 # 3.1. Area-specific solutions:
 
