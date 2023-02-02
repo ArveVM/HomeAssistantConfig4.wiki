@@ -10,7 +10,7 @@ This file is about my configuration, the principles I have selected to use.
 - [Solutions; Compartmentalized Solutions](#solutions-compartmentalized-solutions)
 - [Configureation; Share](#configuration-share)
 - ["Advanced YAML-guide"](#advanced-yaml-guide)
-
+---
 <br />
 <br />
 
