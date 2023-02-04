@@ -15,6 +15,16 @@
 
 
 ## Install - see instruction on Priceanalyzer-github
+
+## config
+
+<img width="209" alt="image" src="https://user-images.githubusercontent.com/96014323/216790644-935e9f1b-28c2-4ef6-8c24-691ae6ed28da.png">
+
+<img width="198" alt="image" src="https://user-images.githubusercontent.com/96014323/216791191-7e7db609-ccce-4ecb-9cd4-45396c16c95c.png">
+
+
+
+
 ### Code sample to add additional cost (add when creating entity):  
 
 Using some variables in the start of the code,, to easily adopt new values when adding a new sensor/entity:
@@ -88,6 +98,17 @@ Kode for 2022/2023:
 {{ price | round(4)}}
 
 ```
+
+{"default_temp": 75, 
+"five_most_expensive": 40, 
+"is_falling": 50, 
+"five_cheapest": 65, 
+"ten_cheapest": 50, 
+"low_price": 60, 
+"not_cheap_not_expensive": 50, 
+"min_price_for_day": 80}
+
+
 source: https://www.morenett.no/informasjon/nettleie-privat
 test-tip: 
 - copy&paste code in Dev.tools/template
