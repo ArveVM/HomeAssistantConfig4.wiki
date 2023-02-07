@@ -96,7 +96,7 @@ Read more about solution in:
 <br />
 
 # Backend Solutions:
-- [HA-stats](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/hastats.md) my HA-instance's stats of sensor-count and yaml-line-count development  
+- [[Solution-HAstats]] - my HA-instance's stats of sensor-count and yaml-line-count development  
 - [[Solution-AdGuard]] - Enable HA-control of AdGuard
 - Network - capacity
 - Server - load/capacity
