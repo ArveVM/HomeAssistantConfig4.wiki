@@ -11,12 +11,17 @@ Focus so far have been on:
 
 
 ## How it works (for me):
+Install Sensor/integrations
 - First set up HA with Bluetooth (see my doc on Bluetooth/espHome BT-proxy)
 - then buy a MiFlora BT flower-sensor
 - connect MiFlora to HA,, mine are picked up by Xiaomi BLE-integration,, it will give 5 sensors    (rename device to Plant-xx (change xx to next number of physical plant-sensors, and physically label the actual device))
+
+Combine sensors to plant
 - add integration Plant Monitor,, add name of plant and choose the sensors from the MiFlora (and possible a humidity-sensor from the room)
   - you might want to check for latin plant names at [Pl@ntNet](https://identify.plantnet.org/the-plant-list/species)
   - if you don't get the latin name right, the openplantbook-integration is helping you choose the right one,,,,
+
+
 - then the integration will add a plant.-device and a bunch of number-helpers for thresholds collected from openplant - which will be used by the plant card and plant status
 
 
@@ -41,8 +46,8 @@ PS; the card has no UI,, so you have to configure in YAML (but good guides on th
 | ----------| ------------------------------------------ | ------------------- |
 |HACS-int   | [Plant](https://github.com/Olen/homeassistant-plant/) | Create devices of plants, get data from openplantbook, create thresholds, present in card
 |HACS-int   | [ OpenPlantbook](https://github.com/Olen/home-assistant-openplantbook) | Let Plant get data from openplantbook, input to thresholds
-|HACS-card  | [ Flower Card](https://github.com/Olen/lovelace-flower-card/) | Present plant in card, showing name, picture, thresholds
-
+|HACS-frontend  | [ Flower Card](https://github.com/Olen/lovelace-flower-card/) | Present plant in card, showing name, picture, thresholds
+|HACS-frontend  | Card-tools
 
 
 
