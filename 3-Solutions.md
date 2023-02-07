@@ -5,7 +5,6 @@ Read more about solution in:
 <br />
 
 **Quick overview:**
-
 - [General solutions](#General-solutions)
 - [Area-specifig solutions](#Area-specific-solutions)
 - [Backend Solutions](#Backend-solutions)
@@ -15,7 +14,8 @@ Read more about solution in:
 
 # General solutions:
 - [[Solution-Cameras]] - Setup Frigate, connection to cameras and card-setup
-
+- [[Solution-Plants]] - Get standard settings for each plant, and report thresholds - and present usefull info in cards
+- [[Solution-ToDo]] - Create dynamic todo-list on other solutions status-entities (let other solutions poulate this card with tasks and status')
 - Whole house:
   - All lights
   - All heaters 
@@ -26,10 +26,6 @@ Read more about solution in:
     - With local thermostat (with input to HA)
     - Without local thermostat
     - "smart-heaters"
-<details><summary>ToDo; Create dynamic todo-list on other solutions status-entities</summary>
-  - [ToDo](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/todo.md)  create todo-list (and let other solutions poulate with tasks and status)
-<br />
-</details>
 
 <details><summary>Hotwater; SoC, Price-adjusted heating, Salmonella-warning   -     (expand for details)</summary>
   - [Hotwater SoC](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/hotwater_soc.md) Calculate hotwater-tank SoC, including charge-time and show stats  
@@ -82,7 +78,6 @@ Read more about solution in:
   </details>        
 - Eva HAN Instant power usage, estimate full hour 
       
-- [[Solution-Plants]] - Get standard settings for each plant, and report thresholds - and present usefull info in cards 
 - Weather forecast
 ---
 <br />
