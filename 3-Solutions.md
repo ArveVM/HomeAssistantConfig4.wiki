@@ -6,22 +6,15 @@ Read more about solution in:
 
 **Quick overview:**
 
-- [Area-specifig solutions](#Area-specific-solutions)
 - [General solutions](#General-solutions)
+- [Area-specifig solutions](#Area-specific-solutions)
 - [Backend Solutions](#Backend-solutions)
 ---
 <br />
 <br />
 
-# Area-specific solutions:
-
-- [Kid S - linen](https://github.com/ArveVM/HomeAssistantConfig4/tree/master/avm_yaml/packages/solutions/kids_linen.md): Settings of last changed linen, length until next, length until warning, create and complete todo 
----
-<br />
-<br />
-
 # General solutions:
-- [Cameras](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/cameras.md) - Frigate, connection to cameras and card-setup
+- [[Solution-Cameras]] - Setup Frigate, connection to cameras and card-setup
 
 - Whole house:
   - All lights
@@ -91,6 +84,13 @@ Read more about solution in:
       
 - [Plants](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/plant.md) Get standard settings for each plant, and report thresholds - and present usefull info in cards 
 - Weather forecast
+---
+<br />
+<br />
+
+# Area-specific solutions:
+
+- [[Solution-KidS-linen]] - Settings of last changed linen, length until next, length until warning, create and complete todo 
 ---
 <br />
 <br />
