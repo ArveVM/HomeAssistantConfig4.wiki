@@ -82,7 +82,7 @@ Read more about solution in:
   </details>        
 - Eva HAN Instant power usage, estimate full hour 
       
-- [Plants](https://github.com/ArveVM/HomeAssistantConfig4/blob/master/avm_yaml/packages/solutions/plant.md) Get standard settings for each plant, and report thresholds - and present usefull info in cards 
+- [[Solution-Plants]] - Get standard settings for each plant, and report thresholds - and present usefull info in cards 
 - Weather forecast
 ---
 <br />
