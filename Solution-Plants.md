@@ -15,6 +15,9 @@ Install Sensor/integrations
 - First set up HA with Bluetooth (see my doc on Bluetooth/espHome BT-proxy)
 - then buy a MiFlora BT flower-sensor
 - connect MiFlora to HA,, mine are picked up by Xiaomi BLE-integration,, it will give 5 sensors    (rename device to Plant-xx (change xx to next number of physical plant-sensors, and physically label the actual device))
+  - Plant-01 = "Rubber plant"
+  - Plant-02 = "Avokado"
+  - Plant-03 = "Arroid Palm"
 
 Combine sensors to plant
 - add integration Plant Monitor,, add name of plant and choose the sensors from the MiFlora (and possible a humidity-sensor from the room)
