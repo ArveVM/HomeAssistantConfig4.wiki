@@ -13,6 +13,8 @@ so basically the tables are
  - long term statistics (hourly average/max/min or state for long term storage 
    - reporting through Statistics-card, HACS-History explorer card (with statistics-settings), or HACS-Apex-chart-card (with statistics-settings
 
+PS; the ix-lines are all Indexes
+
 
 <img width="295" alt="image" src="https://user-images.githubusercontent.com/96014323/218283395-ec7db51f-8794-4b03-bb2f-6b55bdb8dcd2.png">
 
