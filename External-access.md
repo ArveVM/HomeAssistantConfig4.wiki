@@ -1,22 +1,21 @@
-# VPN
+# Option#1: VPN
 
 Configured on UDMP, access through key and username/pwd
 
 
-# DuckDNS++ for HA
+# Option#2: DuckDNS++ 
 
-Configured ducdns-domain 
+### for HA
 
-Open UDMP firewall for 433, point to NGNIX-reverse proxy IP/docker
+- Configured ducdns-domain
+- Open UDMP firewall for 433, point to NGNIX-reverse proxy IP/docker
+- Ngnix-reverse-proxy configured to forward traffic from duckdns-domain to HA IP/port
+  - including ssl-sertificate from LetsEncrypt
 
-Ngnix-reverse-proxy forward traffic from duckdns-domain to HA IP/port
 
+###  DuckDNS++ for HA-test2
 
-# DuckDNS++ for HA-test2
-
-Configured ducdns-sub-domain 
-
-use the previously configured "UDMP firewall for 433, point to NGNIX-reverse proxy IP/docker"
-
-Ngnix-reverse-proxy forward traffic from duckdns-domain to HA-test2 IP/port
-
+- use ducdns-domain (no config for sub-domain in duckdns
+- use the previously configured "UDMP firewall for 433, point to NGNIX-reverse proxy IP/docker"
+- Ngnix-reverse-proxy configured forward traffic from duckdns-domain to HA-test2 IP/port if trafic is from sub-domain
+  - including ssl-sertificate from LetsEncrypt for sub-domain
