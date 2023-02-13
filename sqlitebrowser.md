@@ -8,10 +8,10 @@ select name, sum(pgsize)/1000000 as size from dbstat group by name order by size
 seems like after just a year of HA there is sufficient "long term" statistics 
 
 so basically the tables are 
- - states
- - short term statistics - (5-min average/max/min for normal history-graphs)
- - long term statistics (hourly average/max/min or state for long term storage 
-   - reporting through Statistics-card, HACS-History explorer card (with statistics-settings), or HACS-Apex-chart-card (with statistics-settings
+ 1. states / state_attributes
+ 2. short term statistics - (5-min average/max/min for normal history-graphs)
+ 3. long term statistics (hourly average/max/min or state for long term storage 
+    - reporting through Statistics-card/Statistics-graph-card, HACS-History explorer card (with statistics-settings), or HACS-Apex-chart-card (with statistics-settings
 
 PS; the ix-lines are all Indexes
 
