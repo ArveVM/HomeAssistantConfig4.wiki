@@ -1,4 +1,13 @@
 # Config History
+<br />
+<br />
+
+## Table of contents:
+|Chapters   |Description/purpose |
+|----------|-----------------------------|
+| V1 |["is 'HA-thing' really something? ,, or just a hype, OK, I'll check it out"](#v1-is-ha-thing-really-something--or-just-a-hype-ok-ill-check-it-out) |
+|||
+|[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
 
 ## v4: Creating Solutions-trinity, Solutions GUI-input, Mushroom dashboard, Card-reuse, Node-anchors
 ### Jan 2023;
@@ -41,6 +50,8 @@
 ### Sept 2022;
 - Cleanup in 'solutions concept',, starting to re-write code to match concept-trinity of yaml/dashboard/readMe
 - re-posting to new GitHub-repo
+<br />
+<br />
 
 
 ## v3: unRaid, UI Minimalist, All in on "Functionality & Solutions"
@@ -66,6 +77,8 @@
 **Start on configuration principles**
 - Move the previous included packages-folder further into new re-named folder-structure, to enable cleaner principles
 - Adding documentation to GitHub - knowledge-sharing and try to get some feeback/improvements
+<br />
+<br />
 
 
 ## v2: "Level up HA + and new home network backbone" -> prepare for IoT
@@ -88,6 +101,8 @@
     - created folder Entities and sub-folders for each type functionality (sensor, template, utilitymeters) with a loooot of help and guiding from mrRR !!
     - inspired by Franck Nijhof - started removing all functionality into their respective integration,,, that gave med understanding of functionality,, but I lost overview of the 'solution' i was trying to make work
     - got thoroughly frustrated by the "a bit here and a bit there - where do I see the fulll picture?")
+<br />
+<br />
 
 
 ## v1: "is 'HA-thing' really something? ,, or just a hype, OK, I'll check it out"
