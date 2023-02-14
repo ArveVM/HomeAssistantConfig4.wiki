@@ -3,12 +3,24 @@
 <br />
 
 ## Table of contents:
-|Chapters   |Description/purpose |
-|----------|-----------------------------|
+| Chapters |Description/purpose |
+| -------- |-----------------------------|
 | V1 |["is 'HA-thing' really something? ,, or just a hype, OK, I'll check it out"](#v1-is-ha-thing-really-something--or-just-a-hype-ok-ill-check-it-out) |
 | V2 |["Level up HA + and new home network backbone" -> prepare for IoT](#v2-level-up-ha--and-new-home-network-backbone---prepare-for-iot)|
 | V3 |[unRaid, UI Minimalist, All in on "Functionality & Solutions"](#v3-unraid-ui-minimalist-all-in-on-functionality--solutions)|
-| V4 |[Creating Solutions-trinity, Solutions GUI-input, Mushroom dashboard, Card-reuse, Node-anchors](#v4-creating-solutions-trinity-solutions-gui-input-mushroom-dashboard-card-reuse-node-anchors)|
+| V4 |[Creating Solutions-trinity, Solutions GUI-input, Mushroom dashboard, Card-reuse, Node-anchors](#v4-creating-solutions-trinity-solutions-gui-|
+| V5 |[Wiki-doc, test-env, Core, MariaDB, Statistics](#v5-creating-solutions-trinity-solutions-gui-input-mushroom-dashboard-card-reuse-node-anchors)|
+
+<br />
+<br />
+
+## v5: Wiki-doc, test-environment, Core, MariaDB, Statistics
+### Feb 2023;
+- Moving documentation to wiki on github,, better structure and a few indexes,, might use this to document new Dockers as well?
+- Setup HA-test-environment(s), using Core/docker
+- Testing MariaDB for test-environment,, working on migration of statistics
+  - "Deep-dive" in how DB is structured,, building knowledge
+
 <br />
 <br />
 
