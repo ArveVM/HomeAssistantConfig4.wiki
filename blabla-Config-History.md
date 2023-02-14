@@ -17,6 +17,7 @@
 ## v5: Wiki-doc, test-environment, Core, MariaDB, Statistics
 ### Feb 2023;
 - Moving documentation to wiki on github,, better structure and a few indexes,, might use this to document new Dockers as well?
+  - documentation on Solutions moved from yaml-folder to wiki-page,, but structured in overview of solutions (within the wiki)
 - Setup HA-test-environment(s), using Core/docker
 - Testing MariaDB for test-environment,, working on migration of statistics
   - "Deep-dive" in how DB is structured,, building knowledge
