@@ -6,8 +6,11 @@
 |Chapters   |Description/purpose |
 |----------|-----------------------------|
 | V1 |["is 'HA-thing' really something? ,, or just a hype, OK, I'll check it out"](#v1-is-ha-thing-really-something--or-just-a-hype-ok-ill-check-it-out) |
-|||
-|[[1 Configuration]] | About the buildup of my configuration, <br /> Packages -> Functionality -> Solutions -> Compartmentalized-solutions -> share |
+| V2 |["Level up HA + and new home network backbone" -> prepare for IoT](#v2-level-up-ha--and-new-home-network-backbone---prepare-for-iot)|
+| V3 |[unRaid, UI Minimalist, All in on "Functionality & Solutions"](#v3-unraid-ui-minimalist-all-in-on-functionality--solutions)|
+| V4 |[Creating Solutions-trinity, Solutions GUI-input, Mushroom dashboard, Card-reuse, Node-anchors](#v4-creating-solutions-trinity-solutions-gui-input-mushroom-dashboard-card-reuse-node-anchors)|
+<br />
+<br />
 
 ## v4: Creating Solutions-trinity, Solutions GUI-input, Mushroom dashboard, Card-reuse, Node-anchors
 ### Jan 2023;
@@ -108,7 +111,7 @@
 ## v1: "is 'HA-thing' really something? ,, or just a hype, OK, I'll check it out"
 ### December 2021; Launch of my HA-enedevour
 
-- Pi3, image from HA
+- Pi3, image from HA, Balena-flash to SD-card
 - wifi on Deco M5
 - created simple garage-door automation with Shelly1's mostly like Rob's at https://www.youtube.com/watch?v=WEZUxXNiERQ&t=41s - but reversed the reed-switch to confirm when door is closed
 - Some lights added, conbeeII and z2M/mosquitto and wifi (nedis)
