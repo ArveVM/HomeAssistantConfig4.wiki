@@ -1,4 +1,4 @@
 - I consider myself on the bottom part of "list of greatest coder in the HA-community", but I might introduce a "how to see the big picture" approach that newbies like me might benefit from, both on understanding functionality and easy access to working solutions from others.
 - English is NOT my native language - so if in doubt of what I'm thinking, please ask ;). And in advance; please excuse any verbal abuse or bad language,, I somethimes forget that I don't controll who read what I post online :(
-- Please verify whatever you take away from my configuration compared to others,, there are so many good examples out theere (and a few of them are listed below).
+- Please verify whatever you take away from my configuration compared to others,, there are so many good examples out theere (and a few of them are listed in [[Mentors-and-Inspirators]]).
 - "My config principles" might seem obvious to the experienced HA user,, but from my perspective it gives a good overview of some ground-rules that give me structure and ability to add solution-based "packages" or share with others.
