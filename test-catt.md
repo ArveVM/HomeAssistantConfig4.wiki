@@ -10,3 +10,32 @@ pip3 install catt:
 <img width="739" alt="image" src="https://user-images.githubusercontent.com/96014323/218704974-f00bde59-a2a7-4679-8e4b-9afb562d0aa4.png">
 
 
+
+
+Add user
+
+
+https://community.home-assistant.io/t/using-catt/130332/578
+
+config;
+https://community.home-assistant.io/t/using-catt/130332/127
+
+
+
+display language:
+
+https://community.home-assistant.io/t/set-regional-locale-settings-when-casting-to-google-nest-hub/475019
+
+
+cast sh
+
+https://community.home-assistant.io/t/automatically-cast-home-assistant-to-nest-hub/132792/41
+
+
+catt-guide:
+https://vninja.net/2022/01/05/homeassistant-google-nest-hub-2nd-gen/
+
+
+
+auth_providers:
+https://www.home-assistant.io/docs/authentication/providers/
