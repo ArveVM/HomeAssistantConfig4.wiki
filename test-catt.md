@@ -1,6 +1,9 @@
 
 Inspiration/idea from ThomasH
 
+cast nest hub  192.168.20.23
+
+
 guide used:  https://www.welcometothefuture.one/videos/catt-and-home-assistant
 
 testing on HA-core-test,, just using terminal from Core/docker
@@ -48,4 +51,5 @@ https://github.com/home-assistant/home-assistant.io/pull/26268?fbclid=IwAR3bdgx6
 
 Dash-Cast integration (HACS):
 https://github.com/AlexxIT/DashCast
+
 
