@@ -39,3 +39,13 @@ https://vninja.net/2022/01/05/homeassistant-google-nest-hub-2nd-gen/
 
 auth_providers:
 https://www.home-assistant.io/docs/authentication/providers/
+
+
+
+bug-report:
+https://github.com/home-assistant/home-assistant.io/pull/26268?fbclid=IwAR3bdgx6O76Jwws-OqdoMXNJ5Ce_WTQc_UH4Z6DuMQkvsJJOxk61rZ6lSWA
+
+
+Dash-Cast integration (HACS):
+https://github.com/AlexxIT/DashCast
+
