@@ -22,10 +22,10 @@
 - Testing MariaDB for test-environment,, working on migration of statistics
   - "Deep-dive" in how DB is structured,, building knowledge
 - Looking into CATT as substitute for Cast to Nest Hub
-- First official HA-contribution,, Pull request #26268 created and approved !!   - new badge achieved :)
+- First official HA-contribution,, Pull request #26268 created and approved !!   
 <img width="234" alt="image" src="https://user-images.githubusercontent.com/96014323/219857522-f68f87d8-822b-413a-8b41-0408c45ba58e.png">
 
-  - new badge achieved :)
+  - new badge achieved :)   - thanks to mr RR for louring med into splitting config and thereby clearing config-yaml of all config and ThomasH for support/troubleshooting in auth_providers trying to get CATT to work
 - dd
 
 <br />
