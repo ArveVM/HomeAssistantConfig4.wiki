@@ -21,6 +21,8 @@
 - Setup HA-test-environment(s), using Core/docker
 - Testing MariaDB for test-environment,, working on migration of statistics
   - "Deep-dive" in how DB is structured,, building knowledge
+- Looking into CATT as substitute for Cast to Nest Hub
+- First official HA-contribution,, Pull request #26268 created and approved !!   - new badge achieved :)
 
 <br />
 <br />
