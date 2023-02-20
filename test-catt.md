@@ -1,6 +1,80 @@
 
 Inspiration/idea from ThomasH
 
+
+---
+Current test in packages:
+
+```ruby
+# https://community.home-assistant.io/t/google-nest-hub-as-dashboard-with-dashcast-add-on/460217
+# Mark that the auth_provider MUST be registered in configuration.yaml, and not included via packages :)
+
+
+input_boolean:
+  hallway_nest_hub_recast:
+    name: Hallway Nest Hub recast
+    icon: mdi:magic-staff
+
+
+script:
+  hallway_cast_nest_hub:
+    alias: Hallway cast Nest Hub
+    sequence:
+      - choose:
+          - conditions:
+              - condition: template
+                value_template: "{{ state_attr('media_player.hallway_nest_hub', 'app_name') != 'DashCast' }}"
+              - condition: state
+                entity_id: input_boolean.hallway_nest_hub_recast
+                state: "on"
+            sequence:
+              - service: media_player.volume_set
+                data:
+                  volume_level: 0
+                target:
+                  entity_id: media_player.hallway_nest_hub
+              - service: dash_cast.load_url
+                data:
+                  entity_id: media_player.hallway_nest_hub
+                  url: http://192.168.2.141:8129/nest-hub/nest_hub      # This URL should be viewable from 
+                  force: true
+
+
+
+automation:
+  - id: 2a778068-6620-4ae7-8a29-ed7097509333
+    alias: "_Hallway nest hub recast"
+    description: ""
+    trigger:
+      - platform: template
+        value_template: "{{ state_attr('media_player.hallway_nest_hub', 'app_name') != 'DashCast' }}"
+    condition: 
+      - condition: state
+        entity_id: input_boolean.hallway_nest_hub_recast
+        state: "on"
+    action:
+      - service: script.hallway_cast_nest_hub  # The script above
+        data: {}
+    mode: singl
+```
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 cast nest hub  192.168.20.23
 
 
