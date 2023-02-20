@@ -10,6 +10,11 @@ Current test in packages:
 # Mark that the auth_provider MUST be registered in configuration.yaml, and not included via packages :)
 
 
+
+shell_command:
+  # cast_living_room_display: "catt -d 'Living Room' cast_site 'http://192.168.1.x:8123/lovelace/0'"
+  hallway_nest_hub_cast1: "catt -d 'Hallway Nest Hub' cast_site 'http://192.168.2.141:8129/nest-hub/nest_hub'"
+
 input_boolean:
   hallway_nest_hub_recast:
     name: Hallway Nest Hub recast
@@ -17,8 +22,8 @@ input_boolean:
 
 
 script:
-  hallway_cast_nest_hub:
-    alias: Hallway cast Nest Hub
+  hallway_nest_hub:
+    alias: Hallway Nest Hub
     sequence:
       - choose:
           - conditions:
@@ -33,11 +38,12 @@ script:
                   volume_level: 0
                 target:
                   entity_id: media_player.hallway_nest_hub
-              - service: dash_cast.load_url
-                data:
-                  entity_id: media_player.hallway_nest_hub
-                  url: http://192.168.2.141:8129/nest-hub/nest_hub      # This URL should be viewable from 
-                  force: true
+              - service: shell_command.hallway_nest_hub_cast1
+              # - service: dash_cast.load_url
+              #   data:
+              #     entity_id: media_player.hallway_nest_hub
+              #     url: http://192.168.2.141:8129/nest-hub/nest_hub      # This URL should be viewable from 
+              #     force: true
 
 
 
@@ -53,9 +59,10 @@ automation:
         entity_id: input_boolean.hallway_nest_hub_recast
         state: "on"
     action:
-      - service: script.hallway_cast_nest_hub  # The script above
+      - service: script.hallway_nest_hub  # The script above
         data: {}
-    mode: singl
+    mode: single
+
 ```
 ---
 
