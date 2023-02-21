@@ -78,7 +78,7 @@ For each Solution documented, there should be referenced which functionality is 
 #### My implementation:
    - [Integrations-folder](https://github.com/ArveVM/HomeAssistantConfig4/tree/master/avm_yaml/packages/integrations)
    - List of noteworthy functionality is here: 
-     - https://github.com/ArveVM/HomeAssistantConfig4/edit/master/README.md#functionality
+     - https://github.com/ArveVM/HomeAssistantConfig4/master/README.md#functionality
      - PS: The ones which is self-explainde or thoroughly documented by bloggers&youtubers you'll have to figure out yourself :)
  ---
 <br />
