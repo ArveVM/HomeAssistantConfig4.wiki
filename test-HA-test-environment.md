@@ -26,3 +26,8 @@ restore to test (planned steps - need further details! )
   - database
 
 .. or is it more suitable to delete all appdata and restore ??
+
+
+HACS?   https://hacs.xyz/docs/setup/download/
+
+
