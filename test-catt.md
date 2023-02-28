@@ -1,6 +1,7 @@
 
 Inspiration/idea from ThomasH
 
+in addition to what is specified below,, I've also added the ha-catt-fix, see integrations/HACS-frontend
 
 ---
 Current test in packages:
