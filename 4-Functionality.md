@@ -155,12 +155,18 @@ Doc-requ:
 
 ## Add-ons - unRaid Dockers:
 
-- AdGuard
+- AdGuard  (DNS, web-filtering)
+- Ngnix-reverse-proxy   (Enable external access; create ssl-sertificate, guide ssl-traffic to right IP internally (require duckdns+fw-port-forwarding setup)
 - Zigbee2mqtt
 - Mosquitto (mqtt-broker)
-- Ngnix-reverse-proxy
 - Frigate (NVR)
 - VS-code (for unRaid Dockers) 
   - with the [Home Assistant Configuration Helper extension](https://marketplace.visualstudio.com/items?itemName=keesschollaart.vscode-home-assistant)
   - and "sync/sharing" to my public GitHub-repo enabled  (this actal repo) :) 
+- test - HA
+- Homepage - web-page with grouped shortcust to all self-hosted stuff (including HA and all HA-tools)
+- Glances
+- HDDTemp (addon to Glances to get Hard-drive temperatures)
+- Unraid-API (enable docker contro (on/off) and some info on each dockerl
+- Duplicacy - backup-tool
 <br />
