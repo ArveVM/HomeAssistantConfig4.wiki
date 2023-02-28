@@ -10,7 +10,7 @@ PwrCtrl Limit:  (powerHourSave) - Define capacity-limit, calculate trend and adj
     4. Dashboard:
       * yaml-dashboard (but you can copy dashboard-code to UI-dashboard/card    
       
-    ### how it works:
+### how it works:
     Create input-number as capacity-limit, and security treshold - to give an actionable limit
     
     Calculate full hour trend, and current percentage towards trend (deducted security-treshold)
