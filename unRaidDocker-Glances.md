@@ -15,6 +15,8 @@ Integrated in HA through the Glances-integration; https://www.home-assistant.io/
 
 
 
+# Buggsy 2023-02-28:
+
 
 
 issue now,,, not starting web-gui, and not providing data to HA (since 18 hours ago,, might be upgrade to 2023.2.5 - but how can that break a docker??)
