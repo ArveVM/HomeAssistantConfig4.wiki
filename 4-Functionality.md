@@ -141,11 +141,12 @@ Doc-requ:
 - Samba share
 - Terminal & SSH
 - File Editor - edit yaml-files
-- ESPHome (depricated, replaced by ESPHome docker in unRaid
-- Mosquitto broker (depricated, replaced by Mosquito docker in unRaid)
-- DNSmasq (depricated, replaced by Adguard)
-- Duckdns (depricated, replaced by ngnix)
-- Let's encrypt (depricated, replaced by ngnix)
+- Depricated ones, replaced by Dockers in unRaid:
+  - ESPHome 
+  - Mosquitto broker 
+  - DNSmasq (replaced by Adguard)
+  - Duckdns (replaced by ngnix)
+  - Let's encrypt (replaced by ngnix/used within ngnix)
 
 ## Add-ons - HACS
 - Studio Code Server - edit yaml-files, sync config to GitHub
@@ -170,3 +171,5 @@ Doc-requ:
 - Unraid-API (enable docker contro (on/off) and some info on each dockerl
 - Duplicacy - backup-tool
 <br />
+
+***
