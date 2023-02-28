@@ -33,3 +33,9 @@ One tabbed card to gather sub-solutions in one view. Added one tab for documenta
 <br />
 <br />
 
+System_monitor
+unraid api
+glances hdd-temp
+uptime
+docker-monitor    (den har noke tricks frå ThomasH,,,, må få ein repeat på dei,,,)
+
