@@ -38,7 +38,7 @@ Only those with some level of config or interest for myself/others are documente
 |[Shelly](https://www.home-assistant.io/integrations/shelly/)|[[Int-Shelly]]| Integrate Shelly-pucks, bulbs and power-sockets
 |[Logitech Harmony Hub](https://www.home-assistant.io/integrations/harmony)|[[Int-Logitech-Harmony-Hub]] | Hub for remote-control |
 |||
-|||
+|Glances|add integration, no username/pwd|Metrics/KPI's from unRaid server|
 |[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
 - Google Assistant
 - Logger
@@ -61,7 +61,7 @@ Only those with some level of config or interest for myself/others are documente
 
 - BTHome - get sensor-data from BThome s
 - ESPHome
-- Glances
+
 - Google Calendar
 - Google Cast
 - Supervisor
@@ -166,7 +166,7 @@ Doc-requ:
   - and "sync/sharing" to my public GitHub-repo enabled  (this actal repo) :) 
 - test - HA
 - Homepage - web-page with grouped shortcust to all self-hosted stuff (including HA and all HA-tools)
-- Glances
+- Glances [[unRaidDocker-Glances]]
 - HDDTemp (addon to Glances to get Hard-drive temperatures)
 - Unraid-API (enable docker contro (on/off) and some info on each dockerl
 - Duplicacy - backup-tool
