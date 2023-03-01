@@ -37,6 +37,7 @@ Only those with some level of config or interest for myself/others are documente
 |||
 |[Shelly](https://www.home-assistant.io/integrations/shelly/)|[[Int-Shelly]]| Integrate Shelly-pucks, bulbs and power-sockets
 |[Logitech Harmony Hub](https://www.home-assistant.io/integrations/harmony)|[[Int-Logitech-Harmony-Hub]] | Hub for remote-control |
+|[Notifications for Android TV](https://www.home-assistant.io/integrations/nfandroidtv)|[[Int-Notify-AndroidTV]] | Pass messages to GoogleTV |
 |||
 |Glances|add integration, no username/pwd|Metrics/KPI's from unRaid server|
 |[NUT](https://www.home-assistant.io/integrations/nut/)|[[Int-NUT]]| UPS management|
