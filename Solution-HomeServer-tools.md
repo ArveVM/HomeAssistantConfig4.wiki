@@ -1,7 +1,7 @@
                                                   ArveVM, February.2023
 # HomeServer tools
 ### Why ??  
-- I'm kind of cheap,, and try to be some kind of environmentally aware,, so seeing the utilization of server as the self-hosting/Homeassistant journey spinns around is kind of important. I don't want to by to much to early, and I want to know if i re-configure something - what is the performance impact (and so on)
+- I'm kind of like ,, and try to be some kind of environmentally aware,, so seeing the utilization of server as the self-hosting/Homeassistant journey spinns around is kind of important. I don't want to by to much to early, and I want to know if i re-configure something - what is the performance impact (and so on)
 
 <br />
 
