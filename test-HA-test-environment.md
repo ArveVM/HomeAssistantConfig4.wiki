@@ -31,3 +31,7 @@ restore to test (planned steps - need further details! )
 HACS?   https://hacs.xyz/docs/setup/download/
 
 
+<img width="1197" alt="image" src="https://user-images.githubusercontent.com/96014323/224322491-daba0234-6003-4d26-a3c8-6c4f7b410be2.png">
+
+
+Quite possibly the Console Shell command BASH  - should be changed to Shell
