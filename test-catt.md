@@ -3,6 +3,10 @@ Inspiration/idea from ThomasH
 
 in addition to what is specified below,, I've also added the ha-catt-fix, see integrations/HACS-frontend
 
+slett catt:   root@unraid1:/config# pip uninstall catt  
+
+
+
 ---
 Current test in packages:
 
