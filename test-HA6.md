@@ -35,6 +35,10 @@ in secrets.yaml, update secrets_
 - HA_internal_url: "http://192.168.2.???:????"
 - HA_external_url: "https://???.???.duckdns.org"
 
+in http.yaml, update port:
+- server_port: ????
+
+
 ### 6. start docker
 connect to whatever was specified as 'HA_internal_url' in secrets
 
