@@ -29,9 +29,19 @@ Cleanup permissions (because I'm a noob and unzipped tar-backup with a windows-l
 
 <img width="239" alt="image" src="https://user-images.githubusercontent.com/96014323/224944539-9f25a543-4b9d-4e8c-ba46-6fd0b10c416f.png">
 
+in HACS:
+- upgrade xplora, 
+
+<img width="514" alt="image" src="https://user-images.githubusercontent.com/96014323/224946806-d3f9c4ff-affd-4d92-be5d-04f30a868ec0.png">
 
 
+in HACS:
+- re-download Monitor Docker
+- rename monitor_docker.yaml to xxx.yaml----1 from packages (so it is loaded and not failing 
+- re-download Nordpool
+- rename nordpool.yaml from packages (so it is not (so it is loaded and not failing 
 
+restart
 
 
 
