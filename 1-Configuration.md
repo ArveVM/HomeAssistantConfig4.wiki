@@ -174,6 +174,10 @@ YAML-tutorials:
 - Normal:	    https://spacelift.io/blog/yaml
 - Advanced: 	https://yaml.org/spec/1.2.2/
 
+- HA-templating: https://www.home-assistant.io/docs/configuration/templating/
+- HA-dev-yaml-style-guide: https://developers.home-assistant.io/docs/documenting/yaml-style-guide?_highlight=yaml
+
+
 ### Why?
 
 - understand what is a dictionary and what is a list ;)
